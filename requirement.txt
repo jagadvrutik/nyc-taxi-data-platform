@@ -1,0 +1,7 @@
+snowflake-connector-python
+python-dotenv
+requests
+pyarrow
+fsspec
+aiohttp
+pytest

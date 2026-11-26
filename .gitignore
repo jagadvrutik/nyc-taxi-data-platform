@@ -1,0 +1,26 @@
+# Environment variables and credentials
+.env
+
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Local datasets
+data/
+*.parquet
+
+# Logs
+logs/
+*.log
+
+# IDE configuration
+.vscode/
+
+# Private keys
+*.pem
+*.p8
